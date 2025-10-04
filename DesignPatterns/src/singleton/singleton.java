@@ -1,6 +1,6 @@
 package singleton;
 
-public class singleton {
+public class Singleton {
 
     // eager loading singleton
     // the instance is created as soon as the class is loaded, regardless of whether

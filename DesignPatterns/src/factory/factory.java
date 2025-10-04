@@ -1,6 +1,6 @@
 package factory;
 
-public class factory {
+public class Factory {
     interface Logistics {
         void send();
     }
