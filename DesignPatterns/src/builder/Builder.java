@@ -54,3 +54,15 @@ public class Builder {
 
     }
 }
+
+// When to use ? 
+// An object has multiple fields 
+// Immutability is preffered 
+// you want readable, maintainable object creation 
+
+// Avoid when ?
+// Your class is with simply 1-2 fields 
+// You don't need object customization or immutability 
+
+// Pros 
+// Avoids constructor telescoping 
