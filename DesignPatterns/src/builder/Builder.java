@@ -4,11 +4,16 @@ import java.util.List;
 
 public class Builder {
 
+    @SuppressWarnings("unused")
     private String bun;
+    @SuppressWarnings("unused")
     private String patty;
 
+    @SuppressWarnings("unused")
     private boolean hasCheese;
+    @SuppressWarnings("unused")
     private boolean hasMayo;
+    @SuppressWarnings("unused")
     private List<String> toppings;
 
     private Builder(BurgerBuilder burger) {
