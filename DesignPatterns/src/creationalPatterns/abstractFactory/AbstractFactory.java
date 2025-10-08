@@ -1,4 +1,4 @@
-package abstractFactory;
+package creationalPatterns.abstractFactory;
 
 public class AbstractFactory {
 

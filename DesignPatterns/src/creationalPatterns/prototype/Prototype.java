@@ -1,4 +1,4 @@
-package prototype;
+package creationalPatterns.prototype;
 
 import java.util.HashMap;
 import java.util.Map;
